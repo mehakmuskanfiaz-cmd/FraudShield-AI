@@ -126,3 +126,5 @@ instead of 16. PR-AUC stayed about the same (0.772 to 0.770).
 ## Future improvements
 Time-based validation, stronger regularisation, comparison with tree-based models such as XGBoost,
 permutation feature importance and monitoring for data drift.
+
+mehak muskan, rabia, noor
